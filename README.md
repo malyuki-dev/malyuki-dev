@@ -2,7 +2,13 @@
 
 Sou técnico em informática e trabalho com suporte a usuários desde 2023. Curso Análise e Desenvolvimento de Sistemas e estudo segurança defensiva pelo TryHackMe.
 
-## Projeto em destaque
+## Projetos em destaque
+
+### [Análise de logins com Python](https://github.com/malyuki-dev/analise-de-logins)
+
+Laboratório guiado de segurança defensiva com dez eventos fictícios de autenticação. Uma regra compara conta, IP e horário para identificar duas ou mais falhas seguidas de um acesso bem-sucedido em até cinco minutos.
+
+O exercício inclui uma prática interativa, nove testes automatizados e um [relatório de triagem](https://github.com/malyuki-dev/analise-de-logins/blob/main/RELATORIO.md) que separa as evidências das hipóteses.
 
 ### [Base de conhecimento da Autochina CAOA Chery](https://github.com/malyuki-dev/autochina-base-conhecimento)
 
